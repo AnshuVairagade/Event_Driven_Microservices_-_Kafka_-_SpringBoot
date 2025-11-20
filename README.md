@@ -2,6 +2,8 @@
 
 ## Overview
 Developed a producer consumer microservice system where the Order service publishes order events to Kafka and Stock and Email services consume them in separate consumer groups. System enforces strict partition ordering and supports parallel processing and scale. Integration tests and performance tests validate correctness and performance.
+<img width="551" height="215" alt="EventDriven drawio" src="https://github.com/user-attachments/assets/5c5e53dc-6371-4815-93cb-a35aeca9c8d6" />
+
 
 **Stack**  
 Java 17, Spring Boot, Apache Kafka, JUnit, Testcontainers, JMeter, Micrometer, Docker Compose, Maven
